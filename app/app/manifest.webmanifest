@@ -1,0 +1,17 @@
+{
+  "name": "Ngân Sách",
+  "short_name": "Ngân Sách",
+  "description": "Theo dõi thu chi và dự toán gia đình hằng tháng, đồng bộ với Google Sheet.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f2f7",
+  "theme_color": "#2f6fdb",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

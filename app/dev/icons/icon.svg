@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fa8ff"/>
+      <stop offset="1" stop-color="#2452c8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.28" cy="0.05" r="0.85">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.4"/>
+      <stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="house" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="1" stop-color="#d4e3ff" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7a59"/>
+      <stop offset="1" stop-color="#e0452b"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0a6"/>
+      <stop offset="0.45" stop-color="#ffc533"/>
+      <stop offset="1" stop-color="#f28c00"/>
+    </linearGradient>
+    <linearGradient id="coinEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e98a00"/>
+      <stop offset="1" stop-color="#b85e00"/>
+    </linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="30" stdDeviation="32" flood-color="#0b2a7a" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+
+  <!-- Ngôi nhà -->
+  <g filter="url(#sh)">
+    <path d="M232 470 L512 250 L792 470 V790 Q792 840 742 840 H282 Q232 840 232 790 Z" fill="url(#house)"/>
+  </g>
+  <!-- Mái -->
+  <g filter="url(#sh)">
+    <path d="M170 500 L512 228 L854 500" fill="none" stroke="url(#roof)" stroke-width="84" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M220 470 L512 238" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="18" stroke-linecap="round"/>
+  <!-- Cửa sổ -->
+  <rect x="330" y="560" width="130" height="130" rx="30" fill="#9fbcf5"/>
+  <rect x="345" y="575" width="50" height="40" rx="12" fill="#ffffff" opacity="0.6"/>
+
+  <!-- Đồng xu đ -->
+  <g filter="url(#sh)">
+    <circle cx="640" cy="690" r="168" fill="url(#coinEdge)"/>
+    <circle cx="640" cy="668" r="168" fill="url(#coin)"/>
+  </g>
+  <circle cx="640" cy="668" r="128" fill="none" stroke="#fff6cf" stroke-opacity="0.75" stroke-width="14"/>
+  <text x="644" y="741" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="220" fill="#c46a00" opacity="0.9">đ</text>
+  <text x="640" y="734" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="220" fill="#fff7d6">đ</text>
+  <ellipse cx="570" cy="575" rx="58" ry="26" fill="#ffffff" opacity="0.55" transform="rotate(-35 570 575)"/>
+</svg>

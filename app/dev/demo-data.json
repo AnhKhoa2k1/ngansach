@@ -1,0 +1,1205 @@
+{
+ "fetchedAt": "2026-11-30T12:00:00.000Z",
+ "spreadsheetUrl": "https://docs.google.com/spreadsheets/",
+ "transactions": [
+  {
+   "date": "2026-10-01",
+   "type": "Chi",
+   "category": "Tiền nhà",
+   "amount": 5000000,
+   "method": "Chuyển khoản",
+   "member": "Hằng",
+   "note": "",
+   "row": 2
+  },
+  {
+   "date": "2026-10-01",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 3
+  },
+  {
+   "date": "2026-10-02",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 85000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 4
+  },
+  {
+   "date": "2026-10-03",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 5
+  },
+  {
+   "date": "2026-10-04",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 85000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 6
+  },
+  {
+   "date": "2026-10-04",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 80000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 7
+  },
+  {
+   "date": "2026-10-05",
+   "type": "Thu",
+   "category": "Lương",
+   "amount": 18699000,
+   "method": "Chuyển khoản",
+   "member": "Tú",
+   "note": "Lương tháng",
+   "row": 8
+  },
+  {
+   "date": "2026-10-05",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 9
+  },
+  {
+   "date": "2026-10-06",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 85000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 10
+  },
+  {
+   "date": "2026-10-06",
+   "type": "Chi",
+   "category": "Mua sắm",
+   "amount": 450000,
+   "method": "Thẻ",
+   "member": "Hằng",
+   "note": "",
+   "row": 11
+  },
+  {
+   "date": "2026-10-07",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 12
+  },
+  {
+   "date": "2026-10-08",
+   "type": "Chi",
+   "category": "Học phí",
+   "amount": 3500000,
+   "method": "Chuyển khoản",
+   "member": "Hằng",
+   "note": "Học phí con",
+   "row": 13
+  },
+  {
+   "date": "2026-10-08",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 14
+  },
+  {
+   "date": "2026-10-08",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 80000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 15
+  },
+  {
+   "date": "2026-10-09",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 16
+  },
+  {
+   "date": "2026-10-09",
+   "type": "Chi",
+   "category": "Giải trí",
+   "amount": 180000,
+   "method": "Thẻ",
+   "member": "Tú",
+   "note": "Cuối tuần",
+   "row": 17
+  },
+  {
+   "date": "2026-10-10",
+   "type": "Thu",
+   "category": "Lương",
+   "amount": 13500000,
+   "method": "Chuyển khoản",
+   "member": "Hằng",
+   "note": "Lương tháng",
+   "row": 18
+  },
+  {
+   "date": "2026-10-10",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 19
+  },
+  {
+   "date": "2026-10-11",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 85000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 20
+  },
+  {
+   "date": "2026-10-12",
+   "type": "Chi",
+   "category": "Tiền điện",
+   "amount": 920000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 21
+  },
+  {
+   "date": "2026-10-12",
+   "type": "Chi",
+   "category": "Tiền nước",
+   "amount": 195000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 22
+  },
+  {
+   "date": "2026-10-12",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 23
+  },
+  {
+   "date": "2026-10-12",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 100000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 24
+  },
+  {
+   "date": "2026-10-12",
+   "type": "Chi",
+   "category": "Mua sắm",
+   "amount": 320000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 25
+  },
+  {
+   "date": "2026-10-13",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 26
+  },
+  {
+   "date": "2026-10-14",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 27
+  },
+  {
+   "date": "2026-10-15",
+   "type": "Chi",
+   "category": "Internet & điện thoại",
+   "amount": 380000,
+   "method": "Thẻ",
+   "member": "Tú",
+   "note": "",
+   "row": 28
+  },
+  {
+   "date": "2026-10-15",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 29
+  },
+  {
+   "date": "2026-10-16",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 30
+  },
+  {
+   "date": "2026-10-16",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 100000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 31
+  },
+  {
+   "date": "2026-10-17",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 32
+  },
+  {
+   "date": "2026-10-18",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 33
+  },
+  {
+   "date": "2026-10-18",
+   "type": "Chi",
+   "category": "Mua sắm",
+   "amount": 320000,
+   "method": "Thẻ",
+   "member": "Hằng",
+   "note": "",
+   "row": 34
+  },
+  {
+   "date": "2026-10-18",
+   "type": "Chi",
+   "category": "Giải trí",
+   "amount": 250000,
+   "method": "Thẻ",
+   "member": "Hằng",
+   "note": "Cuối tuần",
+   "row": 35
+  },
+  {
+   "date": "2026-10-18",
+   "type": "Chi",
+   "category": "Y tế",
+   "amount": 460000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "Khám bệnh & thuốc",
+   "row": 36
+  },
+  {
+   "date": "2026-10-19",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 85000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 37
+  },
+  {
+   "date": "2026-10-20",
+   "type": "Thu",
+   "category": "Thu nhập làm thêm",
+   "amount": 2800000,
+   "method": "Chuyển khoản",
+   "member": "Tú",
+   "note": "Freelance",
+   "row": 38
+  },
+  {
+   "date": "2026-10-20",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 39
+  },
+  {
+   "date": "2026-10-20",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 100000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 40
+  },
+  {
+   "date": "2026-10-21",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 85000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 41
+  },
+  {
+   "date": "2026-10-22",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 42
+  },
+  {
+   "date": "2026-10-23",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 43
+  },
+  {
+   "date": "2026-10-24",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 44
+  },
+  {
+   "date": "2026-10-24",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 80000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 45
+  },
+  {
+   "date": "2026-10-24",
+   "type": "Chi",
+   "category": "Mua sắm",
+   "amount": 150000,
+   "method": "Thẻ",
+   "member": "Hằng",
+   "note": "",
+   "row": 46
+  },
+  {
+   "date": "2026-10-25",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 47
+  },
+  {
+   "date": "2026-10-26",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 48
+  },
+  {
+   "date": "2026-10-27",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 49
+  },
+  {
+   "date": "2026-10-27",
+   "type": "Chi",
+   "category": "Giải trí",
+   "amount": 180000,
+   "method": "Thẻ",
+   "member": "Tú",
+   "note": "Cuối tuần",
+   "row": 50
+  },
+  {
+   "date": "2026-10-28",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 51
+  },
+  {
+   "date": "2026-10-28",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 70000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 52
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 53
+  },
+  {
+   "date": "2026-10-30",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 54
+  },
+  {
+   "date": "2026-10-30",
+   "type": "Chi",
+   "category": "Mua sắm",
+   "amount": 150000,
+   "method": "Thẻ",
+   "member": "Hằng",
+   "note": "",
+   "row": 55
+  },
+  {
+   "date": "2026-10-31",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 56
+  },
+  {
+   "date": "2026-11-01",
+   "type": "Chi",
+   "category": "Tiền nhà",
+   "amount": 5000000,
+   "method": "Chuyển khoản",
+   "member": "Hằng",
+   "note": "",
+   "row": 57
+  },
+  {
+   "date": "2026-11-01",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 58
+  },
+  {
+   "date": "2026-11-02",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 59
+  },
+  {
+   "date": "2026-11-03",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 60
+  },
+  {
+   "date": "2026-11-04",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 61
+  },
+  {
+   "date": "2026-11-04",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 70000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 62
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Thu",
+   "category": "Lương",
+   "amount": 18699000,
+   "method": "Chuyển khoản",
+   "member": "Tú",
+   "note": "Lương tháng",
+   "row": 63
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 64
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 65
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Chi",
+   "category": "Mua sắm",
+   "amount": 320000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 66
+  },
+  {
+   "date": "2026-11-07",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 85000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 67
+  },
+  {
+   "date": "2026-11-08",
+   "type": "Chi",
+   "category": "Học phí",
+   "amount": 3500000,
+   "method": "Chuyển khoản",
+   "member": "Hằng",
+   "note": "Học phí con",
+   "row": 68
+  },
+  {
+   "date": "2026-11-08",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 69
+  },
+  {
+   "date": "2026-11-08",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 70000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 70
+  },
+  {
+   "date": "2026-11-09",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 71
+  },
+  {
+   "date": "2026-11-09",
+   "type": "Chi",
+   "category": "Giải trí",
+   "amount": 180000,
+   "method": "Thẻ",
+   "member": "Tú",
+   "note": "Cuối tuần",
+   "row": 72
+  },
+  {
+   "date": "2026-11-10",
+   "type": "Thu",
+   "category": "Lương",
+   "amount": 13500000,
+   "method": "Chuyển khoản",
+   "member": "Hằng",
+   "note": "Lương tháng",
+   "row": 73
+  },
+  {
+   "date": "2026-11-10",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 74
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 75
+  },
+  {
+   "date": "2026-11-12",
+   "type": "Chi",
+   "category": "Tiền điện",
+   "amount": 860000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 76
+  },
+  {
+   "date": "2026-11-12",
+   "type": "Chi",
+   "category": "Tiền nước",
+   "amount": 195000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 77
+  },
+  {
+   "date": "2026-11-12",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 78
+  },
+  {
+   "date": "2026-11-12",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 100000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 79
+  },
+  {
+   "date": "2026-11-12",
+   "type": "Chi",
+   "category": "Mua sắm",
+   "amount": 320000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 80
+  },
+  {
+   "date": "2026-11-13",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 81
+  },
+  {
+   "date": "2026-11-14",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 82
+  },
+  {
+   "date": "2026-11-15",
+   "type": "Chi",
+   "category": "Internet & điện thoại",
+   "amount": 380000,
+   "method": "Thẻ",
+   "member": "Tú",
+   "note": "",
+   "row": 83
+  },
+  {
+   "date": "2026-11-15",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 84
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 85
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 100000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 86
+  },
+  {
+   "date": "2026-11-17",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 87
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 88
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Chi",
+   "category": "Mua sắm",
+   "amount": 450000,
+   "method": "Thẻ",
+   "member": "Hằng",
+   "note": "",
+   "row": 89
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Chi",
+   "category": "Giải trí",
+   "amount": 250000,
+   "method": "Thẻ",
+   "member": "Tú",
+   "note": "Cuối tuần",
+   "row": 90
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Chi",
+   "category": "Y tế",
+   "amount": 460000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "Khám bệnh & thuốc",
+   "row": 91
+  },
+  {
+   "date": "2026-11-19",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 92
+  },
+  {
+   "date": "2026-11-20",
+   "type": "Thu",
+   "category": "Thu nhập làm thêm",
+   "amount": 2800000,
+   "method": "Chuyển khoản",
+   "member": "Tú",
+   "note": "Freelance",
+   "row": 93
+  },
+  {
+   "date": "2026-11-20",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 150000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 94
+  },
+  {
+   "date": "2026-11-20",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 100000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 95
+  },
+  {
+   "date": "2026-11-21",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 96
+  },
+  {
+   "date": "2026-11-22",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 97
+  },
+  {
+   "date": "2026-11-23",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 260000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 98
+  },
+  {
+   "date": "2026-11-24",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 85000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 99
+  },
+  {
+   "date": "2026-11-24",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 80000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 100
+  },
+  {
+   "date": "2026-11-24",
+   "type": "Chi",
+   "category": "Mua sắm",
+   "amount": 150000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 101
+  },
+  {
+   "date": "2026-11-25",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 102
+  },
+  {
+   "date": "2026-11-26",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 85000,
+   "method": "Tiền mặt",
+   "member": "Tú",
+   "note": "",
+   "row": 103
+  },
+  {
+   "date": "2026-11-27",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 104
+  },
+  {
+   "date": "2026-11-27",
+   "type": "Chi",
+   "category": "Giải trí",
+   "amount": 250000,
+   "method": "Thẻ",
+   "member": "Tú",
+   "note": "Cuối tuần",
+   "row": 105
+  },
+  {
+   "date": "2026-11-28",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 210000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 106
+  },
+  {
+   "date": "2026-11-28",
+   "type": "Chi",
+   "category": "Xăng xe & đi lại",
+   "amount": 100000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 107
+  },
+  {
+   "date": "2026-11-29",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 85000,
+   "method": "Tiền mặt",
+   "member": "Hằng",
+   "note": "",
+   "row": 108
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Chi",
+   "category": "Ăn uống",
+   "amount": 120000,
+   "method": "Ví điện tử",
+   "member": "Tú",
+   "note": "",
+   "row": 109
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Chi",
+   "category": "Mua sắm",
+   "amount": 320000,
+   "method": "Ví điện tử",
+   "member": "Hằng",
+   "note": "",
+   "row": 110
+  }
+ ],
+ "categories": [
+  {
+   "name": "Lương",
+   "group": "Thu nhập",
+   "type": "Thu",
+   "budget": 33000000
+  },
+  {
+   "name": "Thu nhập làm thêm",
+   "group": "Thu nhập",
+   "type": "Thu",
+   "budget": 3000000
+  },
+  {
+   "name": "Thu khác",
+   "group": "Thu nhập",
+   "type": "Thu",
+   "budget": 0
+  },
+  {
+   "name": "Tiền nhà",
+   "group": "Thiết yếu",
+   "type": "Chi",
+   "budget": 5000000
+  },
+  {
+   "name": "Tiền điện",
+   "group": "Thiết yếu",
+   "type": "Chi",
+   "budget": 900000
+  },
+  {
+   "name": "Tiền nước",
+   "group": "Thiết yếu",
+   "type": "Chi",
+   "budget": 200000
+  },
+  {
+   "name": "Internet & điện thoại",
+   "group": "Thiết yếu",
+   "type": "Chi",
+   "budget": 400000
+  },
+  {
+   "name": "Ăn uống",
+   "group": "Sinh hoạt",
+   "type": "Chi",
+   "budget": 6000000
+  },
+  {
+   "name": "Xăng xe & đi lại",
+   "group": "Sinh hoạt",
+   "type": "Chi",
+   "budget": 800000
+  },
+  {
+   "name": "Mua sắm",
+   "group": "Sinh hoạt",
+   "type": "Chi",
+   "budget": 1500000
+  },
+  {
+   "name": "Học phí",
+   "group": "Giáo dục",
+   "type": "Chi",
+   "budget": 3500000
+  },
+  {
+   "name": "Y tế",
+   "group": "Sức khỏe",
+   "type": "Chi",
+   "budget": 500000
+  },
+  {
+   "name": "Giải trí",
+   "group": "Khác",
+   "type": "Chi",
+   "budget": 700000
+  },
+  {
+   "name": "Hiếu hỉ & quà tặng",
+   "group": "Khác",
+   "type": "Chi",
+   "budget": 0
+  },
+  {
+   "name": "Chi khác",
+   "group": "Khác",
+   "type": "Chi",
+   "budget": 0
+  }
+ ],
+ "methods": [
+  "Tiền mặt",
+  "Chuyển khoản",
+  "Thẻ",
+  "Ví điện tử"
+ ],
+ "members": [
+  "Tú",
+  "Hằng"
+ ],
+ "groups": [
+  "Thiết yếu",
+  "Sinh hoạt",
+  "Giáo dục",
+  "Sức khỏe",
+  "Khác"
+ ]
+}

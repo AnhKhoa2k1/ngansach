@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Ngân Sách</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Ngân Sách">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#1e293b">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="view" class="page"></main>
+
+  <nav class="dock" id="dock">
+    <button class="nav on" data-tab="home" aria-label="Tổng quan">
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 2 11.5h3V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1v-8.5h3L12 3Z"/></svg>Tổng quan
+    </button>
+    <button class="nav" data-tab="budget" aria-label="Ngân sách">
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v3H3V5Zm0 5.5h12v3H3v-3ZM3 16h7v3H3v-3Z"/></svg>Ngân sách
+    </button>
+    <button class="nav" data-tab="ledger" aria-label="Sổ ghi">
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm8 1.5V8h4.5L14 3.5ZM7 12v2h10v-2H7Zm0 4v2h7v-2H7Z"/></svg>Sổ ghi
+    </button>
+    <button class="nav" data-tab="year" aria-label="Cả năm">
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M5 20V10h3v10H5Zm5.5 0V4h3v16h-3ZM16 20v-7h3v7h-3Z"/></svg>Cả năm
+    </button>
+    <button class="add" id="addBtn" aria-label="Ghi khoản mới">
+      <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M11 5h2v6h6v2h-6v6h-2v-6H5v-2h6z"/></svg>
+    </button>
+  </nav>
+
+  <div id="screenRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
